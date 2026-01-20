@@ -18,5 +18,11 @@ void test_validate_my_username()
      * TODO: Replace the line below with your code here as described above to verify your /conf/username.txt 
      * config file and my_username() functions are setup properly
      */
-    TEST_ASSERT_TRUE_MESSAGE(false,"AESD students, please fix me!");
+
+    char* malloc_username = malloc_username_from_conf_file();    //Get username saved in conf file
+    const char* function_username = my_username();		//get username from function
+    TEST_ASSERT_EQUAL_STRING_MESSAGE(malloc_username, function_username, "Strings are not matching!"); //check if the strings are equal
+    //TEST_ASSERT_TRUE_MESSAGE(false,"AESD students, please fix me!");
+    free(malloc_username);
 }
+ 
