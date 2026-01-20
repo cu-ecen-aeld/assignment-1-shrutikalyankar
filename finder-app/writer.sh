@@ -1,3 +1,4 @@
+#Acknowledgements: Lost ChatGPT chat, acknowledgements in comments below.
 #!/bin/bash
  
 if [ $# -lt 2 ]; then
@@ -9,6 +10,7 @@ fi
 writefile="$1"
 writestr="$2"
 
+#Used chat gpt to write this
 writedir=$(dirname "$writefile")
 mkdir -p "$writedir" || {
 	echo "Error could not create directory."

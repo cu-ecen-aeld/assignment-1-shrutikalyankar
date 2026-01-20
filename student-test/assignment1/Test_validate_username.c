@@ -19,9 +19,9 @@ void test_validate_my_username()
      * config file and my_username() functions are setup properly
      */
 
-    char* malloc_username = malloc_username_from_conf_file();
-    const char* function_username = my_username();
-    TEST_ASSERT_EQUAL_STRING_MESSAGE(malloc_username, function_username, "Strings are not matching!");
+    char* malloc_username = malloc_username_from_conf_file();    //Get username saved in conf file
+    const char* function_username = my_username();		//get username from function
+    TEST_ASSERT_EQUAL_STRING_MESSAGE(malloc_username, function_username, "Strings are not matching!"); //check if the strings are equal
     //TEST_ASSERT_TRUE_MESSAGE(false,"AESD students, please fix me!");
     free(malloc_username);
 }

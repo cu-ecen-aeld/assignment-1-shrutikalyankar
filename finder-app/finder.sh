@@ -1,6 +1,8 @@
+#Acknowledgements: I have unfortunately lost the chatGPT chat history as I did not login on the VM. 
+#I will write acknowledgements in comments
 #!/bin/bash
 
-if [ $# -lt 2 ]; then
+if [ $# -lt 2 ]; then   
 	echo "Error: arguments not present."
 	echo "Usage: $0 <filesdir><searchstr>"
 	exit 1
@@ -9,6 +11,7 @@ fi
 filesdir="$1"
 searchstr="$2"
 
+#There was an error in this if condition. I asked chatgpt for help debugging. The issue was that there were extra spaces
 if [ ! -d "$filesdir" ]; then
 	echo "Error: $filesdir is not a directory."
 	exit 1
